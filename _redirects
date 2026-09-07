@@ -41,4 +41,12 @@
 # --- クラスタJ-2：給与計算の自動化 → blog-ppp（2026-09-03 統合） ---
 /blog/blog-ooo.html    /blog/blog-ppp.html      301
 
+# --- クラスタD-1：副業エンジニアの単価相場 → blog-j（2026-09-07 統合） ---
+/blog/blog-o.html      /blog/blog-j.html        301
+
+# --- クラスタD-2：エンジニアのスポット副業 完全ガイド → blog-c（2026-09-07 統合） ---
+/blog/blog-d.html      /blog/blog-c.html        301
+/blog/blog-g.html      /blog/blog-c.html        301
+/blog/blog-l.html      /blog/blog-c.html        301
+
 # --- 以降、統合するたびにこのファイルへ追記する ---
