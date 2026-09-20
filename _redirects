@@ -50,3 +50,19 @@
 /blog/blog-l.html      /blog/blog-c.html        301
 
 # --- 以降、統合するたびにこのファイルへ追記する ---
+
+# --- クラスタF：FDE副業 完全ガイド → blog-jjj（2026-09-10 統合） ---
+/blog/blog-mm.html     /blog/blog-jjj.html      301
+/blog/blog-qqq.html    /blog/blog-jjj.html      301
+/blog/blog-xxx.html    /blog/blog-jjj.html      301
+
+# --- クラスタE：FDE活用 完全ガイド（発注者向け） → blog-ii（2026-09-14 統合） ---
+/blog/blog-rr.html     /blog/blog-ii.html       301
+/blog/blog-nnn.html    /blog/blog-ii.html       301
+/blog/blog-ttt.html    /blog/blog-ii.html       301
+
+# --- クラスタH-1：介護・福祉事業所の業務DX → blog-yy（2026-09-17 統合） ---
+/blog/blog-sss.html    /blog/blog-yy.html       301
+
+# --- クラスタH改：医療機関の資格証明書管理は AI-OCR クラスタへ移管 → blog-ff（2026-09-17 統合） ---
+/blog/blog-hhh.html    /blog/blog-ff.html       301

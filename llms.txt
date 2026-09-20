@@ -36,23 +36,18 @@
 - [士業のAI活用をスポット発注で実現する方法｜税理士・社労士事務所のAI導入入門](https://anken.bisii.co.jp/blog/blog-bb.html)
 - [請求書・書類処理のAI-OCR自動化 完全ガイド【2026年版】｜費用相場・導入3ステップ・バックオフィスAI化の事例](https://anken.bisii.co.jp/blog/blog-ff.html)
 - [求人原稿・スカウト文のAI自動生成をスポット発注で実現する方法](https://anken.bisii.co.jp/blog/blog-gg.html)
-- [FDE（フォワード・デプロイド・エンジニア）とは？AI導入を成功させる新職種をスポット外注で確保する方法](https://anken.bisii.co.jp/blog/blog-ii.html)
+- [FDE（フォワード・デプロイド・エンジニア）とは？発注者のための活用完全ガイド【2026年版】](https://anken.bisii.co.jp/blog/blog-ii.html)
 - [契約書AIチェック導入をスポット外注で実現する方法](https://anken.bisii.co.jp/blog/blog-jj.html)
 - [不動産業のAI活用をスポット外注で実現する方法](https://anken.bisii.co.jp/blog/blog-nn.html)
 - [AI研修の費用相場と助成金【2026年版】｜形式別の料金・内訳と最大75%補助の申請手順](https://anken.bisii.co.jp/blog/blog-pp.html)
-- [FDEに依頼できる業務範囲と活用事例3選](https://anken.bisii.co.jp/blog/blog-rr.html)
 - [EC在庫管理のAI自動化をスポット外注で実現する方法](https://anken.bisii.co.jp/blog/blog-tt.html)
 - [建設業・製造業のAI活用完全ガイド【2026年版】｜CAD図面読み取り・数量拾い出し・外観検査をスポット外注で自動化する](https://anken.bisii.co.jp/blog/blog-ww.html)
-- [社会福祉法人・介護施設の業務DXをスポット外注で実現する方法｜給与計算・シフト・記録をAI化する3ステップ](https://anken.bisii.co.jp/blog/blog-yy.html)
+- [介護・福祉事業所の業務DX 完全ガイド【2026年版】｜給与計算・シフト・介護記録・ヘルパーマッチングをAI化する費用と3ステップ](https://anken.bisii.co.jp/blog/blog-yy.html)
 - [RPAの無人稼働エラーをAIで自動復旧する方法｜製造業のRPA監視をスポット外注で実現する3ステップ](https://anken.bisii.co.jp/blog/blog-bbb.html)
 - [下請法コンプライアンス対応の発注管理システムをスポット外注で構築する方法｜書面交付を自動化する3ステップ](https://anken.bisii.co.jp/blog/blog-ddd.html)
 - [学習塾・教育事業者のAIチャットボット導入をスポット外注で実現する方法｜生徒対応を自動化する3ステップ](https://anken.bisii.co.jp/blog/blog-fff.html)
-- [医療機関の契約医師・資格証明書管理をAI化する方法｜AI-OCR×kintone連携で更新漏れをゼロにする3ステップ](https://anken.bisii.co.jp/blog/blog-hhh.html)
 - [人材派遣スタッフの自動マッチング機能をスポット外注で追加する方法｜既存システムに機能だけを依頼する3ステップ](https://anken.bisii.co.jp/blog/blog-iii.html)
-- [AI定着に失敗する企業こそFDE活用｜スポット外注で現場浸透させる3ステップ【2026年版】](https://anken.bisii.co.jp/blog/blog-nnn.html)
 - [建設業の紙ベース勤怠管理をGPS打刻クラウド化する方法｜現場作業員の出退勤をスポット外注で効率化する3ステップ](https://anken.bisii.co.jp/blog/blog-rrr.html)
-- [訪問介護・障害福祉事業所のヘルパーマッチングをAI化する方法｜スポット外注で業務管理システムを構築する3ステップ](https://anken.bisii.co.jp/blog/blog-sss.html)
-- [AI導入をPoC止まりで終わらせないFDE活用術｜本番運用まで伸ばすスポット外注3ステップ](https://anken.bisii.co.jp/blog/blog-ttt.html)
 - [Power Automate Desktop業務自動化をスポット外注で実現する方法｜RPAシナリオ作成から保守まで依頼する3ステップ](https://anken.bisii.co.jp/blog/blog-cccc.html)
 
 ### 発注者向け｜ガイド・まとめ（ジャンルH）
@@ -90,12 +85,9 @@
 
 ### エンジニア向け（ジャンルC・D）
 
-- [FDE副業の案件探しと継続受注術｜AI導入支援スペシャリストとして週末に安定収入を得る3ステップ](https://anken.bisii.co.jp/blog/blog-xxx.html)
-- [FDE副業の案件を継続受注する方法｜AI導入支援のスポット依頼で選ばれ続ける実績構築3ステップ](https://anken.bisii.co.jp/blog/blog-qqq.html)
-- [FDE副業の単価相場2026年版｜AI導入支援スキルをスポット案件の高収入に変える3ステップ](https://anken.bisii.co.jp/blog/blog-jjj.html)
+- [FDE副業 完全ガイド【2026年版】｜単価相場・案件の探し方・継続受注の3ステップ](https://anken.bisii.co.jp/blog/blog-jjj.html)
 - [エンジニアのスポット副業 完全ガイド【2026年版】｜週1・土日から始める方法と案件の種類](https://anken.bisii.co.jp/blog/blog-c.html)
 - [副業エンジニアの単価相場【2026年版】｜週1・土日スポット案件の時給・月収と単価の上げ方](https://anken.bisii.co.jp/blog/blog-j.html)
-- [FDEスキルを副業・スポット案件に活かす方法](https://anken.bisii.co.jp/blog/blog-mm.html)
 
 ## お問い合わせ・登録
 
