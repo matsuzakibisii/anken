@@ -66,3 +66,9 @@
 
 # --- クラスタH改：医療機関の資格証明書管理は AI-OCR クラスタへ移管 → blog-ff（2026-09-17 統合） ---
 /blog/blog-hhh.html    /blog/blog-ff.html       301
+
+# --- クラスタK-1：採用業務のAI化 完全ガイド → blog-oo（2026-09-21 統合） ---
+/blog/blog-gg.html     /blog/blog-oo.html       301
+
+# --- クラスタK改・移管：企画書レビューは文書チェッククラスタへ → blog-www（2026-09-21 統合） ---
+/blog/blog-uu.html     /blog/blog-www.html      301

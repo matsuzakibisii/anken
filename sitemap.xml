@@ -153,13 +153,6 @@
   </url>
 
   <url>
-    <loc>https://anken.bisii.co.jp/blog/blog-gg.html</loc>
-    <lastmod>2026-06-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
     <loc>https://anken.bisii.co.jp/blog/blog-ii.html</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>monthly</changefreq>
@@ -196,7 +189,7 @@
 
   <url>
     <loc>https://anken.bisii.co.jp/blog/blog-oo.html</loc>
-    <lastmod>2026-07-03</lastmod>
+    <lastmod>2026-09-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -218,13 +211,6 @@
   <url>
     <loc>https://anken.bisii.co.jp/blog/blog-tt.html</loc>
     <lastmod>2026-07-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <url>
-    <loc>https://anken.bisii.co.jp/blog/blog-uu.html</loc>
-    <lastmod>2026-07-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -370,7 +356,7 @@
   </url>
   <url>
     <loc>https://anken.bisii.co.jp/blog/blog-www.html</loc>
-    <lastmod>2026-08-10</lastmod>
+    <lastmod>2026-09-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
