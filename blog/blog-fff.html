@@ -35,7 +35,7 @@
         "description": "学習塾・教育事業者はAIチャットボットを導入することで、生徒・保護者からの定型問い合わせ対応を最大80%自動化し、講師・スタッフの対応工数を大幅に削減できます。スポット外注で最短2週間での導入が可能です。",
         "image": "https://anken.bisii.co.jp/blog/images/img-fff1-hero.png",
         "datePublished": "2026-07-22",
-        "dateModified": "2026-07-22",
+        "dateModified": "2026-07-26",
         "author": {
           "@type": "Organization",
           "name": "ANKEN編集部",
@@ -43,7 +43,7 @@
         },
         "publisher": {
           "@type": "Organization",
-          "name": "株式会社ビシィッ",
+          "name": "ANKEN",
           "logo": {
             "@type": "ImageObject",
             "url": "https://anken.bisii.co.jp/apple-touch-icon.png"
@@ -99,6 +99,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png" />
   <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="preload" as="image" href="images/img-fff1-hero.webp" fetchpriority="high" />
 </head>
 <body>
 
@@ -141,7 +142,7 @@
 
   <!-- フィーチャー画像 -->
   <div class="article-featured-img">
-    <img src="images/img-fff1-hero.png" alt="アイソメトリックイラスト。モダンな学習塾の建物を俯瞰視点で描き、生徒・保護者からのLINEメッセージがAIチャットボットに自動集約されていく様子をサンセットオレンジとディープインディゴの配色で表現" width="1200" height="630">
+    <img src="images/img-fff1-hero.webp" alt="アイソメトリックイラスト。モダンな学習塾の建物を俯瞰視点で描き、生徒・保護者からのLINEメッセージがAIチャットボットに自動集約されていく様子をサンセットオレンジとディープインディゴの配色で表現" width="1200" height="630" fetchpriority="high">
   </div>
 
   <!-- 記事レイアウト -->
@@ -169,6 +170,14 @@
           <li><a href="#sec6">まとめ</a></li>
         </ol>
       </nav>
+
+      <!-- 早期CTA（冒頭で離脱するユーザー向け） -->
+      <div class="cta-box" style="margin:24px 0 32px;">
+        <div class="cta-box__title">「何から手をつければ…」という段階でも大丈夫です</div>
+        <p class="cta-box__desc">生徒・保護者対応のAIチャットボット導入を、固定費ゼロ・スポットで依頼できます。要件が固まっていなくてもOK、しつこい営業は一切ありません。</p>
+        <a href="../contact.html" class="btn btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_fff',event_label:'early_cta'})">👉 無料でスポット依頼を相談する</a>
+        <p class="cta-box__sub">初回相談は無料です。1時間以内にご返信します。</p>
+      </div>
 
       <article>
 
@@ -374,11 +383,11 @@
         <ul class="sidebar-article-list">
           <li>
             <span class="article-tag article-tag--b" style="font-size:11px;margin-bottom:4px;display:inline-block;">発注者向け｜AI開発</span>
-            <a href="blog-z.html">カスタマーサポートのAI化（チャットボット導入）をスポット発注で実現する方法</a>
+            <a href="blog-aaa.html">問い合わせ対応の自動化 完全ガイド【2026年版】</a>
           </li>
           <li>
             <span class="article-tag article-tag--b" style="font-size:11px;margin-bottom:4px;display:inline-block;">発注者向け｜AI開発</span>
-            <a href="blog-jj.html">契約書AIチェック導入をスポット外注で実現する方法</a>
+            <a href="blog-yy.html">介護・福祉事業所の業務DX 完全ガイド【2026年版】</a>
           </li>
           <li>
             <span class="article-tag article-tag--b" style="font-size:11px;margin-bottom:4px;display:inline-block;">発注者向け｜AI開発</span>
@@ -409,5 +418,10 @@
     </div>
   </footer>
 
+
+<!-- モバイル固定CTAバー -->
+<div class="mobile-sticky-cta">
+  <a href="../contact.html" class="mobile-sticky-cta__btn mobile-sticky-cta__btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_fff',event_label:'mobile_sticky'})">無料で相談する</a>
+</div>
 </body>
 </html>

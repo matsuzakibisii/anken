@@ -72,3 +72,15 @@
 
 # --- クラスタK改・移管：企画書レビューは文書チェッククラスタへ → blog-www（2026-09-21 統合） ---
 /blog/blog-uu.html     /blog/blog-www.html      301
+
+# --- クラスタI-1：士業・不動産業のAI活用 → blog-bb（2026-09-24 統合） ---
+/blog/blog-nn.html     /blog/blog-bb.html       301
+
+# --- クラスタL：VB6・Excelマクロ(VBA)老朽化システム保守・移行 → blog-bbbb（2026-09-28 統合） ---
+/blog/blog-vvv.html    /blog/blog-bbbb.html     301
+
+# --- クラスタN：AI業務効率化 実践手順 → blog-r（2026-10-01 統合） ---
+/blog/blog-x.html      /blog/blog-r.html        301
+
+# --- クラスタP：デジタル化・AI導入補助金2026 → blog-cc（2026-10-08 統合） ---
+/blog/blog-ll.html     /blog/blog-cc.html       301

@@ -35,7 +35,7 @@
         "description": "下請法の書面交付義務・禁止事項チェック・帳簿保存に対応した発注管理システムを、スポット外注で低コスト・短期間に構築する3ステップを解説。手動Excel運用から自動化へ移行する実践ガイドです。",
         "image": "https://anken.bisii.co.jp/blog/images/img-ddd1-hero.png",
         "datePublished": "2026-07-21",
-        "dateModified": "2026-07-21",
+        "dateModified": "2026-08-01",
         "author": {
           "@type": "Organization",
           "name": "ANKEN編集部",
@@ -43,7 +43,7 @@
         },
         "publisher": {
           "@type": "Organization",
-          "name": "株式会社ビシィッ",
+          "name": "ANKEN",
           "logo": {
             "@type": "ImageObject",
             "url": "https://anken.bisii.co.jp/apple-touch-icon.png"
@@ -99,6 +99,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png" />
   <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="preload" as="image" href="images/img-ddd1-hero.webp" fetchpriority="high" />
 </head>
 <body>
 
@@ -141,7 +142,7 @@
 
   <!-- フィーチャー画像 -->
   <div class="article-featured-img">
-    <img src="images/img-ddd1-hero.png" alt="コラージュ風のペーパークラフトイラスト。紙の発注書類が切り取られ再構成されてデジタルの発注管理ダッシュボードに変わっていくシーン。ローズレッドとティールの配色" width="1200" height="630">
+    <img src="images/img-ddd1-hero.webp" alt="コラージュ風のペーパークラフトイラスト。紙の発注書類が切り取られ再構成されてデジタルの発注管理ダッシュボードに変わっていくシーン。ローズレッドとティールの配色" width="1200" height="630" fetchpriority="high">
   </div>
 
   <!-- 記事レイアウト -->
@@ -170,6 +171,12 @@
         </ol>
       </nav>
 
+
+      <div class="cta-box" style="margin:24px 0 32px;">
+        <div class="cta-box__title">何から手をつければ…という段階でも大丈夫です</div>
+        <p class="cta-box__desc">ANKENでは、要件が固まっていない段階からのご相談も承っています。スポット外注・AI活用の進め方について、まずはお気軽にお話しください。しつこい営業は一切ありません。</p>
+        <a href="../contact.html" class="btn btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_ddd',event_label:'early_cta'})">👉 無料で相談する（初回相談無料・1時間以内返信）</a>
+      </div>
       <article>
 
         <h2 id="sec1">中小企業が見落としがちな下請法の3大義務</h2>
@@ -386,7 +393,7 @@
           </li>
           <li>
             <span class="article-tag article-tag--a" style="font-size:11px;margin-bottom:4px;display:inline-block;">発注者向け｜スポット外注</span>
-            <a href="blog-qq.html">社内システム・業務ツールの小規模改修をスポット外注で依頼する方法</a>
+            <a href="blog-pillar.html">スポット外注完全ガイド【2026年版】</a>
           </li>
         </ul>
       </div>
@@ -413,5 +420,10 @@
     </div>
   </footer>
 
+
+<!-- モバイル固定CTAバー -->
+<div class="mobile-sticky-cta">
+  <a href="../contact.html" class="mobile-sticky-cta__btn mobile-sticky-cta__btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_ddd',event_label:'mobile_sticky'})">無料で相談する</a>
+</div>
 </body>
 </html>

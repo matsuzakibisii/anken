@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" font-family="'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="480" fill="#0B1221"/>
+
+  <!-- Title -->
+  <text x="600" y="50" text-anchor="middle" font-size="26" font-weight="700" fill="#F59E0B">Copilotプロンプトを使いこなす　3つのコツ</text>
+
+  <!-- Step 1 Box -->
+  <rect x="40" y="80" width="340" height="340" rx="16" fill="#1E293B" stroke="#F59E0B" stroke-width="2.5"/>
+  <rect x="40" y="80" width="340" height="70" rx="16" fill="#F59E0B"/>
+  <rect x="40" y="130" width="340" height="20" fill="#F59E0B"/>
+  <text x="58" y="102" font-size="13" font-weight="700" fill="#0B1221">コツ 1</text>
+  <text x="210" y="128" text-anchor="middle" font-size="21" font-weight="700" fill="#0B1221">役割（ロール）を設定する</text>
+
+  <!-- Step 1 Content -->
+  <text x="60" y="182" font-size="14" fill="#94A3B8">「あなたは○○として」と役割を設定する</text>
+  <text x="60" y="208" font-size="14" fill="#94A3B8">ことで、出力の専門性が上がります。</text>
+  <rect x="60" y="228" width="300" height="140" rx="10" fill="#0F172A"/>
+  <text x="80" y="252" font-size="13" fill="#E2E8F0">❌ 悪い例：</text>
+  <text x="80" y="274" font-size="13" fill="#F87171">「提案書を作成してください」</text>
+  <line x1="60" y1="292" x2="340" y2="292" stroke="#334155" stroke-width="1"/>
+  <text x="80" y="312" font-size="13" fill="#E2E8F0">✅ 良い例：</text>
+  <text x="80" y="334" font-size="13" fill="#86EFAC">「あなたは経験豊富な</text>
+  <text x="80" y="354" font-size="13" fill="#86EFAC"> マーケターとして提案書を…」</text>
+  <text x="210" y="398" text-anchor="middle" font-size="13" fill="#F59E0B">→ 専門的な文体・構成に</text>
+
+  <!-- Arrow 1 -->
+  <text x="400" y="260" font-size="48" fill="#F59E0B">→</text>
+
+  <!-- Step 2 Box -->
+  <rect x="430" y="80" width="340" height="340" rx="16" fill="#1E293B" stroke="#F59E0B" stroke-width="2.5"/>
+  <rect x="430" y="80" width="340" height="70" rx="16" fill="#F59E0B"/>
+  <rect x="430" y="130" width="340" height="20" fill="#F59E0B"/>
+  <text x="448" y="102" font-size="13" font-weight="700" fill="#0B1221">コツ 2</text>
+  <text x="600" y="128" text-anchor="middle" font-size="21" font-weight="700" fill="#0B1221">出力形式を具体的に指定する</text>
+
+  <!-- Step 2 Content -->
+  <text x="450" y="182" font-size="14" fill="#94A3B8">フォーマットを指定するほど</text>
+  <text x="450" y="208" font-size="14" fill="#94A3B8">そのまま使えるアウトプットになります。</text>
+  <rect x="450" y="228" width="300" height="140" rx="10" fill="#0F172A"/>
+  <text x="470" y="252" font-size="13" fill="#E2E8F0">指定できる形式の例：</text>
+  <text x="470" y="278" font-size="13" fill="#86EFAC">・箇条書きで 3点</text>
+  <text x="470" y="302" font-size="13" fill="#86EFAC">・表形式で 比較する</text>
+  <text x="470" y="326" font-size="13" fill="#86EFAC">・○○字以内で まとめる</text>
+  <text x="470" y="350" font-size="13" fill="#86EFAC">・3セクションに分けて</text>
+  <text x="600" y="398" text-anchor="middle" font-size="13" fill="#F59E0B">→ コピペで即使える品質に</text>
+
+  <!-- Arrow 2 -->
+  <text x="790" y="260" font-size="48" fill="#F59E0B">→</text>
+
+  <!-- Step 3 Box -->
+  <rect x="820" y="80" width="340" height="340" rx="16" fill="#1E293B" stroke="#F59E0B" stroke-width="2.5"/>
+  <rect x="820" y="80" width="340" height="70" rx="16" fill="#F59E0B"/>
+  <rect x="820" y="130" width="340" height="20" fill="#F59E0B"/>
+  <text x="838" y="102" font-size="13" font-weight="700" fill="#0B1221">コツ 3</text>
+  <text x="990" y="128" text-anchor="middle" font-size="21" font-weight="700" fill="#0B1221">下書きとして使い必ず確認する</text>
+
+  <!-- Step 3 Content -->
+  <text x="840" y="182" font-size="14" fill="#94A3B8">Copilotは優秀なアシスタント。</text>
+  <text x="840" y="208" font-size="14" fill="#94A3B8">最終確認は必ず人間が行います。</text>
+  <rect x="840" y="228" width="300" height="140" rx="10" fill="#0F172A"/>
+  <text x="860" y="258" font-size="13" fill="#E2E8F0">確認すべきポイント：</text>
+  <text x="860" y="284" font-size="13" fill="#FDE68A">⚠ 事実・数値の正確性</text>
+  <text x="860" y="308" font-size="13" fill="#FDE68A">⚠ 固有名詞・社名の確認</text>
+  <text x="860" y="332" font-size="13" fill="#FDE68A">⚠ トーン・文体の調整</text>
+  <text x="860" y="356" font-size="13" fill="#FDE68A">⚠ 社外公開前の最終チェック</text>
+  <text x="990" y="398" text-anchor="middle" font-size="13" fill="#F59E0B">→ 安心・安全に活用できる</text>
+
+  <!-- Bottom tagline -->
+  <text x="600" y="454" text-anchor="middle" font-size="15" fill="#64748B">この3つを実践するだけで、Copilotの活用品質が格段に上がります</text>
+</svg>

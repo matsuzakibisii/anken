@@ -35,7 +35,7 @@
         "description": "GoogleのNotebookLMの使い方・設定・活用法を初心者向けに解説。音声概要（Audio Overview）・FAQ自動生成・PDFや動画からのQ&A機能を業務に活かす方法を網羅した2026年版ガイド。",
         "image": "https://anken.bisii.co.jp/blog/images/img-xx1-hero.png",
         "datePublished": "2026-07-11",
-        "dateModified": "2026-07-11",
+        "dateModified": "2026-08-01",
         "author": {
           "@type": "Organization",
           "name": "ANKEN編集部",
@@ -43,7 +43,7 @@
         },
         "publisher": {
           "@type": "Organization",
-          "name": "株式会社ビシィッ",
+          "name": "ANKEN",
           "logo": {
             "@type": "ImageObject",
             "url": "https://anken.bisii.co.jp/apple-touch-icon.png"
@@ -105,6 +105,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png" />
   <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="preload" as="image" href="images/img-xx1-hero.webp" fetchpriority="high" />
 </head>
 <body>
 
@@ -147,7 +148,7 @@
 
   <!-- フィーチャー画像 -->
   <div class="article-featured-img">
-    <img src="images/img-xx1-hero.png" alt="3Dレンダー風のイラスト。半透明のノートブックが浮かび、周囲からPDF・動画・Webページが吸い込まれ、Q&Aカード・音声波形・マインドマップが放射状に展開される。バイオレットとライムグリーンの配色で知識の整理と活用を表現" width="1200" height="630">
+    <img src="images/img-xx1-hero.webp" alt="3Dレンダー風のイラスト。半透明のノートブックが浮かび、周囲からPDF・動画・Webページが吸い込まれ、Q&Aカード・音声波形・マインドマップが放射状に展開される。バイオレットとライムグリーンの配色で知識の整理と活用を表現" width="1200" height="630" fetchpriority="high">
   </div>
 
   <!-- 記事レイアウト -->
@@ -177,6 +178,12 @@
         </ol>
       </nav>
 
+
+      <div class="cta-box" style="margin:24px 0 32px;">
+        <div class="cta-box__title">何から手をつければ…という段階でも大丈夫です</div>
+        <p class="cta-box__desc">ANKENでは、要件が固まっていない段階からのご相談も承っています。スポット外注・AI活用の進め方について、まずはお気軽にお話しください。しつこい営業は一切ありません。</p>
+        <a href="../contact.html" class="btn btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_xx',event_label:'early_cta'})">👉 無料で相談する（初回相談無料・1時間以内返信）</a>
+      </div>
       <article>
 
         <h2 id="sec1">NotebookLMとは｜他のAIと何が違うのか</h2>
@@ -338,7 +345,7 @@
         <nav class="article-nav" aria-label="関連記事">
           <a href="blog-ww.html" class="article-nav__link article-nav__link--prev">
             <span class="article-nav__label">← 前の記事</span>
-            <span class="article-nav__title">建築・CAD図面のAI活用をスポット外注で実現する方法</span>
+            <span class="article-nav__title">建設業・製造業のAI活用完全ガイド【2026年版】</span>
           </a>
           <a href="blog-yy.html" class="article-nav__link article-nav__link--next">
             <span class="article-nav__label">次の記事 →</span>
@@ -374,8 +381,8 @@
             <a href="blog-ss.html">Gemini for Google Workspaceの使い方と活用法</a>
           </li>
           <li>
-            <span class="article-tag article-tag--e" style="font-size:11px;margin-bottom:4px;display:inline-block;">AIの使い方・設定・機能解説</span>
-            <a href="blog-ee.html">社内AIリテラシー研修の進め方｜ChatGPT・Claude導入で何を教えるべきか</a>
+            <span class="article-tag article-tag--b" style="font-size:11px;margin-bottom:4px;display:inline-block;">発注者向け｜AI開発</span>
+            <a href="blog-pp.html">AI研修の費用相場と助成金【2026年版】</a>
           </li>
         </ul>
       </div>
@@ -402,5 +409,10 @@
     </div>
   </footer>
 
+
+<!-- モバイル固定CTAバー -->
+<div class="mobile-sticky-cta">
+  <a href="../contact.html" class="mobile-sticky-cta__btn mobile-sticky-cta__btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_xx',event_label:'mobile_sticky'})">無料で相談する</a>
+</div>
 </body>
 </html>

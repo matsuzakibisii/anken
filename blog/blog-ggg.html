@@ -35,7 +35,7 @@
         "description": "自社製品・企業情報をAI検索（AIO/GEO）に対応させるには、情報の棚卸し→直接回答型コンテンツ設計→技術実装の3ステップが基本です。ChatGPT・Perplexityで引用される情報設計の具体的な手順を解説します。",
         "image": "https://anken.bisii.co.jp/blog/images/img-ggg1-hero.png",
         "datePublished": "2026-07-23",
-        "dateModified": "2026-07-23",
+        "dateModified": "2026-08-01",
         "author": {
           "@type": "Organization",
           "name": "ANKEN編集部",
@@ -43,7 +43,7 @@
         },
         "publisher": {
           "@type": "Organization",
-          "name": "株式会社ビシィッ",
+          "name": "ANKEN",
           "logo": {
             "@type": "ImageObject",
             "url": "https://anken.bisii.co.jp/apple-touch-icon.png"
@@ -99,6 +99,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png" />
   <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="preload" as="image" href="images/img-ggg1-hero.webp" fetchpriority="high" />
 </head>
 <body>
 
@@ -141,7 +142,7 @@
 
   <!-- フィーチャー画像 -->
   <div class="article-featured-img">
-    <img src="images/img-ggg1-hero.png" alt="ミニマルな抽象構図。マゼンタとシアンの幾何学的な情報フローを表すグラフィック。AIクローラーが構造化されたコンテンツブロックを引用するイメージ" width="1200" height="630">
+    <img src="images/img-ggg1-hero.webp" alt="ミニマルな抽象構図。マゼンタとシアンの幾何学的な情報フローを表すグラフィック。AIクローラーが構造化されたコンテンツブロックを引用するイメージ" width="1200" height="630" fetchpriority="high">
   </div>
 
   <!-- 記事レイアウト -->
@@ -170,6 +171,12 @@
         </ol>
       </nav>
 
+
+      <div class="cta-box" style="margin:24px 0 32px;">
+        <div class="cta-box__title">何から手をつければ…という段階でも大丈夫です</div>
+        <p class="cta-box__desc">ANKENでは、要件が固まっていない段階からのご相談も承っています。スポット外注・AI活用の進め方について、まずはお気軽にお話しください。しつこい営業は一切ありません。</p>
+        <a href="../contact.html" class="btn btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_ggg',event_label:'early_cta'})">👉 無料で相談する（初回相談無料・1時間以内返信）</a>
+      </div>
       <article>
 
         <h2 id="sec1">AIO/GEOとは何か・なぜ2026年に対応が急務なのか</h2>
@@ -347,9 +354,9 @@
             <span class="article-nav__label">← 前の記事</span>
             <span class="article-nav__title">学習塾・教育事業者のAIチャットボット導入をスポット外注で実現する方法</span>
           </a>
-          <a href="blog-a.html" class="article-nav__link article-nav__link--next">
+          <a href="blog-iii.html" class="article-nav__link article-nav__link--next">
             <span class="article-nav__label">次の記事 →</span>
-            <span class="article-nav__title">即戦力スポットエンジニアの確保方法</span>
+            <span class="article-nav__title">人材派遣スタッフの自動マッチング機能をスポット外注で追加する方法</span>
           </a>
         </nav>
 
@@ -378,11 +385,11 @@
           </li>
           <li>
             <span class="article-tag article-tag--g" style="font-size:11px;margin-bottom:4px;display:inline-block;">AI業務効率化｜方法・手順</span>
-            <a href="blog-hh.html">Notion・Slack連携の情報分散をAIで解消する手順</a>
+            <a href="blog-w.html">社内ナレッジ検索AI（RAG）導入 完全ガイド【2026年版】</a>
           </li>
           <li>
             <span class="article-tag article-tag--g" style="font-size:11px;margin-bottom:4px;display:inline-block;">AI業務効率化｜方法・手順</span>
-            <a href="blog-uu.html">企画書・提案資料をAIでレビュー・改善する手順</a>
+            <a href="blog-www.html">文書・資料をAIでチェック・改善する完全ガイド【2026年版】</a>
           </li>
         </ul>
       </div>
@@ -409,5 +416,10 @@
     </div>
   </footer>
 
+
+<!-- モバイル固定CTAバー -->
+<div class="mobile-sticky-cta">
+  <a href="../contact.html" class="mobile-sticky-cta__btn mobile-sticky-cta__btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_ggg',event_label:'mobile_sticky'})">無料で相談する</a>
+</div>
 </body>
 </html>

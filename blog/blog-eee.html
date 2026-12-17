@@ -35,7 +35,7 @@
         "description": "社内マニュアル動画はAIツールを使えば撮影不要・テキストから最短3時間で完成し、従来比90%のコスト削減が可能です。スクリプト生成からAI動画生成・配信管理まで3ステップで解説します。",
         "image": "https://anken.bisii.co.jp/blog/images/img-eee1-hero.png",
         "datePublished": "2026-07-22",
-        "dateModified": "2026-07-22",
+        "dateModified": "2026-08-01",
         "author": {
           "@type": "Organization",
           "name": "ANKEN編集部",
@@ -43,7 +43,7 @@
         },
         "publisher": {
           "@type": "Organization",
-          "name": "株式会社ビシィッ",
+          "name": "ANKEN",
           "logo": {
             "@type": "ImageObject",
             "url": "https://anken.bisii.co.jp/apple-touch-icon.png"
@@ -99,6 +99,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png" />
   <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="preload" as="image" href="images/img-eee1-hero.webp" fetchpriority="high" />
 </head>
 <body>
 
@@ -141,7 +142,7 @@
 
   <!-- フィーチャー画像 -->
   <div class="article-featured-img">
-    <img src="images/img-eee1-hero.png" alt="水彩風イラスト。手書きのテキストマニュアルが水彩のにじみとともにデジタル動画プレイヤー画面へと変容していくシーン。コバルトブルーとウォームオレンジの透明感ある配色" width="1200" height="630">
+    <img src="images/img-eee1-hero.webp" alt="水彩風イラスト。手書きのテキストマニュアルが水彩のにじみとともにデジタル動画プレイヤー画面へと変容していくシーン。コバルトブルーとウォームオレンジの透明感ある配色" width="1200" height="630" fetchpriority="high">
   </div>
 
   <!-- 記事レイアウト -->
@@ -170,6 +171,12 @@
         </ol>
       </nav>
 
+
+      <div class="cta-box" style="margin:24px 0 32px;">
+        <div class="cta-box__title">何から手をつければ…という段階でも大丈夫です</div>
+        <p class="cta-box__desc">ANKENでは、要件が固まっていない段階からのご相談も承っています。スポット外注・AI活用の進め方について、まずはお気軽にお話しください。しつこい営業は一切ありません。</p>
+        <a href="../contact.html" class="btn btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_eee',event_label:'early_cta'})">👉 無料で相談する（初回相談無料・1時間以内返信）</a>
+      </div>
       <article>
 
         <h2 id="sec1">社内マニュアル動画の制作が「撮影ありき」では続かない理由</h2>
@@ -367,15 +374,23 @@
         <ul class="sidebar-article-list">
           <li>
             <span class="article-tag article-tag--g" style="font-size:11px;margin-bottom:4px;display:inline-block;">AI業務効率化｜方法・手順</span>
-            <a href="blog-x.html">議事録作成をAIで自動化する手順｜5ステップ</a>
+            <a href="blog-r.html">AI業務効率化の実践手順5ステップ</a>
           </li>
           <li>
             <span class="article-tag article-tag--g" style="font-size:11px;margin-bottom:4px;display:inline-block;">AI業務効率化｜方法・手順</span>
-            <a href="blog-uu.html">企画書・提案資料をAIでレビュー・改善する手順</a>
+            <a href="blog-www.html">文書・資料をAIでチェック・改善する完全ガイド【2026年版】</a>
           </li>
           <li>
             <span class="article-tag article-tag--g" style="font-size:11px;margin-bottom:4px;display:inline-block;">AI業務効率化｜方法・手順</span>
             <a href="blog-aaa.html">代表電話・問い合わせ対応のAI自動音声応答を導入する方法</a>
+          </li>
+          <li>
+            <span class="article-tag article-tag--g" style="font-size:11px;margin-bottom:4px;display:inline-block;">AI業務効率化｜方法・手順</span>
+            <a href="blog-mmm.html">AIロールプレイング研修ツールを導入する手順｜営業・接客力を最大化する3ステップ</a>
+          </li>
+          <li>
+            <span class="article-tag article-tag--g" style="font-size:11px;margin-bottom:4px;display:inline-block;">AI業務効率化｜方法・手順</span>
+            <a href="blog-www.html">文書・資料の品質チェックをAIで自動化する手順</a>
           </li>
         </ul>
       </div>
@@ -402,5 +417,10 @@
     </div>
   </footer>
 
+
+<!-- モバイル固定CTAバー -->
+<div class="mobile-sticky-cta">
+  <a href="../contact.html" class="mobile-sticky-cta__btn mobile-sticky-cta__btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_eee',event_label:'mobile_sticky'})">無料で相談する</a>
+</div>
 </body>
 </html>

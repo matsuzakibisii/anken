@@ -38,7 +38,7 @@
         "description": "エンジニア外注でよくある失敗5選と対策を解説。仕様の曖昧さ・コスト超過・品質トラブルなど、発注担当者が陥りやすい落とし穴とスポット発注で低リスクに開発を進める方法を紹介。",
         "image": "https://anken.bisii.co.jp/blog/images/img-t1-hero.png",
         "datePublished": "2026-06-16",
-        "dateModified": "2026-06-16",
+        "dateModified": "2026-08-01",
         "author": {
           "@type": "Organization",
           "name": "ANKEN編集部",
@@ -46,7 +46,7 @@
         },
         "publisher": {
           "@type": "Organization",
-          "name": "株式会社ビシィッ",
+          "name": "ANKEN",
           "logo": {
             "@type": "ImageObject",
             "url": "https://anken.bisii.co.jp/apple-touch-icon.png"
@@ -73,6 +73,7 @@
     ]
   }
   </script>
+  <link rel="preload" as="image" href="images/img-t1-hero.webp" fetchpriority="high" />
 </head>
 <body>
 
@@ -115,7 +116,7 @@
 
   <!-- フィーチャー画像 -->
   <div class="article-featured-img">
-    <img src="images/img-t1-hero.png" alt="エンジニア外注の失敗対策フラットイラスト" width="1200" height="630">
+    <img src="images/img-t1-hero.webp" alt="エンジニア外注の失敗対策フラットイラスト" width="1200" height="630" fetchpriority="high">
   </div>
 
   <!-- 記事レイアウト -->
@@ -146,6 +147,12 @@
         </ol>
       </nav>
 
+
+      <div class="cta-box" style="margin:24px 0 32px;">
+        <div class="cta-box__title">何から手をつければ…という段階でも大丈夫です</div>
+        <p class="cta-box__desc">ANKENでは、要件が固まっていない段階からのご相談も承っています。スポット外注・AI活用の進め方について、まずはお気軽にお話しください。しつこい営業は一切ありません。</p>
+        <a href="../contact.html" class="btn btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_t',event_label:'early_cta'})">👉 無料で相談する（初回相談無料・1時間以内返信）</a>
+      </div>
       <article class="article-body">
 
         <!-- セクション1 -->
@@ -324,9 +331,9 @@
             <span class="article-nav__label">← 前の記事</span>
             <span class="article-nav__title">業務効率化に使えるAIプロンプト集30選</span>
           </a>
-          <a href="blog-u.html" class="article-nav__link article-nav__link--next">
+          <a href="blog-v.html" class="article-nav__link article-nav__link--next">
             <span class="article-nav__label">次の記事 →</span>
-            <span class="article-nav__title">バックオフィスAI化を低コストで実現する方法</span>
+            <span class="article-nav__title">伝わる依頼文の書き方</span>
           </a>
         </nav>
 
@@ -355,7 +362,7 @@
           </li>
           <li>
             <span class="article-tag article-tag--a" style="font-size:11px;margin-bottom:4px;display:inline-block;">発注者向け｜スポット外注</span>
-            <a href="blog-h.html">採用ゼロ・即日稼働のエンジニア外注術</a>
+            <a href="blog-pillar.html">スポット外注完全ガイド【2026年版】</a>
           </li>
           <li>
             <span class="article-tag article-tag--a" style="font-size:11px;margin-bottom:4px;display:inline-block;">発注者向け｜スポット外注</span>
@@ -363,7 +370,7 @@
           </li>
           <li>
             <span class="article-tag article-tag--a" style="font-size:11px;margin-bottom:4px;display:inline-block;">発注者向け｜ガイド・まとめ</span>
-            <a href="blog-ll.html">個人事業主・フリーランスのためのAI導入補助金2026活用法</a>
+            <a href="blog-cc.html">デジタル化・AI導入補助金2026の活用ガイド【2026年版】</a>
           </li>
         </ul>
       </div>
@@ -390,5 +397,10 @@
     </div>
   </footer>
 
+
+<!-- モバイル固定CTAバー -->
+<div class="mobile-sticky-cta">
+  <a href="../contact.html" class="mobile-sticky-cta__btn mobile-sticky-cta__btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_t',event_label:'mobile_sticky'})">無料で相談する</a>
+</div>
 </body>
 </html>

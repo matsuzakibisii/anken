@@ -35,7 +35,7 @@
         "description": "24時間無人稼働のRPAがエラー停止するたびに人が復旧していた属人的な運用を、AI画面監視システムの導入で自動化する方法を3ステップで解説。スポット外注でのRPAリプレイス手順と費用感も紹介します。",
         "image": "https://anken.bisii.co.jp/blog/images/img-bbb1-hero.png",
         "datePublished": "2026-07-17",
-        "dateModified": "2026-07-17",
+        "dateModified": "2026-08-01",
         "author": {
           "@type": "Organization",
           "name": "ANKEN編集部",
@@ -43,7 +43,7 @@
         },
         "publisher": {
           "@type": "Organization",
-          "name": "株式会社ビシィッ",
+          "name": "ANKEN",
           "logo": {
             "@type": "ImageObject",
             "url": "https://anken.bisii.co.jp/apple-touch-icon.png"
@@ -99,6 +99,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
   <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png" />
   <link rel="shortcut icon" href="../favicon.ico" />
+  <link rel="preload" as="image" href="images/img-bbb1-hero.webp" fetchpriority="high" />
 </head>
 <body>
 
@@ -141,7 +142,7 @@
 
   <!-- フィーチャー画像 -->
   <div class="article-featured-img">
-    <img src="images/img-bbb1-hero.png" alt="フラットイラスト。製造工場の生産ラインを俯瞰するダッシュボード画面に、AIがRPAの異常を検知してポップアップを自動クリアし処理を復旧させるシーンをディープネイビーとエレクトリックグリーンの配色で描いたフラットデザイン" width="1200" height="630">
+    <img src="images/img-bbb1-hero.webp" alt="フラットイラスト。製造工場の生産ラインを俯瞰するダッシュボード画面に、AIがRPAの異常を検知してポップアップを自動クリアし処理を復旧させるシーンをディープネイビーとエレクトリックグリーンの配色で描いたフラットデザイン" width="1200" height="630" fetchpriority="high">
   </div>
 
   <!-- 記事レイアウト -->
@@ -170,6 +171,12 @@
         </ol>
       </nav>
 
+
+      <div class="cta-box" style="margin:24px 0 32px;">
+        <div class="cta-box__title">何から手をつければ…という段階でも大丈夫です</div>
+        <p class="cta-box__desc">ANKENでは、要件が固まっていない段階からのご相談も承っています。スポット外注・AI活用の進め方について、まずはお気軽にお話しください。しつこい営業は一切ありません。</p>
+        <a href="../contact.html" class="btn btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_bbb',event_label:'early_cta'})">👉 無料で相談する（初回相談無料・1時間以内返信）</a>
+      </div>
       <article>
 
         <h2 id="sec1">製造業のRPA無人稼働で起きるエラー停止の実態</h2>
@@ -364,7 +371,7 @@
         <ul class="sidebar-article-list">
           <li>
             <span class="article-tag article-tag--b" style="font-size:11px;margin-bottom:4px;display:inline-block;">発注者向け｜AI開発</span>
-            <a href="blog-vv.html">建設業・製造業のAI活用をスポット外注で実現する方法</a>
+            <a href="blog-ww.html">建設業・製造業のAI活用完全ガイド【2026年版】</a>
           </li>
           <li>
             <span class="article-tag article-tag--b" style="font-size:11px;margin-bottom:4px;display:inline-block;">発注者向け｜AI開発</span>
@@ -399,5 +406,10 @@
     </div>
   </footer>
 
+
+<!-- モバイル固定CTAバー -->
+<div class="mobile-sticky-cta">
+  <a href="../contact.html" class="mobile-sticky-cta__btn mobile-sticky-cta__btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_bbb',event_label:'mobile_sticky'})">無料で相談する</a>
+</div>
 </body>
 </html>

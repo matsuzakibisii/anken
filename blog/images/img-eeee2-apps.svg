@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" font-family="'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', sans-serif">
+  <!-- Background -->
+  <rect width="1200" height="500" fill="#0B1221"/>
+
+  <!-- Title -->
+  <text x="600" y="52" text-anchor="middle" font-size="26" font-weight="700" fill="#F59E0B">Microsoft 365 Copilot　アプリ別活用シーン早見表</text>
+
+  <!-- Column headers: 4 apps -->
+  <!-- Word column -->
+  <rect x="30" y="75" width="270" height="395" rx="14" fill="#1E3A5F" stroke="#0078D4" stroke-width="2"/>
+  <rect x="30" y="75" width="270" height="60" rx="14" fill="#0078D4"/>
+  <rect x="30" y="115" width="270" height="20" fill="#0078D4"/>
+  <text x="165" y="113" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">📝 Word</text>
+
+  <!-- Teams column -->
+  <rect x="320" y="75" width="270" height="395" rx="14" fill="#1E3A5F" stroke="#6264A7" stroke-width="2"/>
+  <rect x="320" y="75" width="270" height="60" rx="14" fill="#6264A7"/>
+  <rect x="320" y="115" width="270" height="20" fill="#6264A7"/>
+  <text x="455" y="113" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">💬 Teams</text>
+
+  <!-- Outlook column -->
+  <rect x="610" y="75" width="270" height="395" rx="14" fill="#1E3A5F" stroke="#0072C6" stroke-width="2"/>
+  <rect x="610" y="75" width="270" height="60" rx="14" fill="#0072C6"/>
+  <rect x="610" y="115" width="270" height="20" fill="#0072C6"/>
+  <text x="745" y="113" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">📧 Outlook</text>
+
+  <!-- Excel column -->
+  <rect x="900" y="75" width="270" height="395" rx="14" fill="#1E3A5F" stroke="#217346" stroke-width="2"/>
+  <rect x="900" y="75" width="270" height="60" rx="14" fill="#217346"/>
+  <rect x="900" y="115" width="270" height="20" fill="#217346"/>
+  <text x="1035" y="113" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">📊 Excel</text>
+
+  <!-- Word items -->
+  <g fill="#E2E8F0" font-size="15">
+    <text x="50" y="162">▸ 提案書の骨格作成</text>
+    <text x="50" y="202">▸ 長文の要約（エグゼクティブサマリー）</text>
+    <text x="50" y="242">▸ 文体変換（カジュアル→丁寧）</text>
+    <text x="50" y="282">▸ FAQ・議事録・報告書作成</text>
+    <text x="50" y="322">▸ 契約書の重要事項抽出</text>
+    <text x="50" y="362">▸ 競合比較表の作成</text>
+    <text x="50" y="402">▸ プレスリリース下書き</text>
+    <text x="50" y="438" fill="#F59E0B" font-weight="700">合計 10プロンプト</text>
+  </g>
+
+  <!-- Teams items -->
+  <g fill="#E2E8F0" font-size="15">
+    <text x="340" y="162">▸ 会議の要約とアクション整理</text>
+    <text x="340" y="202">▸ 長いチャットスレッドの要約</text>
+    <text x="340" y="242">▸ リアルタイム質問作成</text>
+    <text x="340" y="282">▸ 1on1振り返り要点整理</text>
+    <text x="340" y="322">▸ プロジェクト進捗報告書</text>
+    <text x="340" y="362">▸ 会議後フォローアップメール</text>
+    <text x="340" y="402">▸ 未読メッセージの重要度仕分け</text>
+    <text x="340" y="438" fill="#F59E0B" font-weight="700">合計 7プロンプト</text>
+  </g>
+
+  <!-- Outlook items -->
+  <g fill="#E2E8F0" font-size="15">
+    <text x="630" y="162">▸ プロフェッショナルな返信文</text>
+    <text x="630" y="202">▸ メールスレッドの要約</text>
+    <text x="630" y="242">▸ 丁寧なお断りメール</text>
+    <text x="630" y="282">▸ お礼メールの作成</text>
+    <text x="630" y="322">▸ 添付ファイルへのコメント返信</text>
+    <text x="630" y="362">▸ 社内アナウンスメール作成</text>
+    <text x="630" y="438" fill="#F59E0B" font-weight="700">合計 6プロンプト</text>
+  </g>
+
+  <!-- Excel items -->
+  <g fill="#E2E8F0" font-size="15">
+    <text x="920" y="162">▸ データの異常値検出</text>
+    <text x="920" y="202">▸ 売上推移グラフの作成</text>
+    <text x="920" y="242">▸ KPI分析コメント生成</text>
+    <text x="920" y="282">▸ Excel関数の使い方解説</text>
+    <text x="920" y="322">▸ 予算と実績の差異分析</text>
+    <text x="920" y="362">▸ ピボットテーブル活用提案</text>
+    <text x="920" y="402">▸ 月次レポートサマリー文</text>
+    <text x="920" y="438" fill="#F59E0B" font-weight="700">合計 7プロンプト</text>
+  </g>
+
+  <!-- Total badge -->
+  <rect x="470" y="460" width="260" height="34" rx="17" fill="#F59E0B"/>
+  <text x="600" y="482" text-anchor="middle" font-size="16" font-weight="700" fill="#0B1221">合計 30プロンプト　今すぐ使える！</text>
+</svg>

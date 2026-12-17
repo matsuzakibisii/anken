@@ -25,19 +25,17 @@
 - [運送業の点検業務システム化をスポット外注で実現する方法｜NFC・kintone連携アプリを単発依頼する3ステップ](https://anken.bisii.co.jp/blog/blog-zz.html)
 - [情シス不在の中小企業が社内IT運用をスポット外注で解決する3ステップ｜ネットワーク・ヘルプデスクを単発で頼む方法](https://anken.bisii.co.jp/blog/blog-ccc.html)
 - [既存ベンダー離脱後のWebサービス保守をスポット外注で引き継ぐ方法｜移管リスクをゼロにする3ステップ](https://anken.bisii.co.jp/blog/blog-kkk.html)
-- [ExcelマクロVBA廃止対応をスポット外注で乗り越える方法｜業務を止めずに移行する3ステップ](https://anken.bisii.co.jp/blog/blog-vvv.html)
 - [DX推進のPM・ディレクターをスポット外注で確保する方法｜社内に旗振り役がいない中小企業が業務改善を進める3ステップ](https://anken.bisii.co.jp/blog/blog-zzz.html)
-- [VB6・AccessVBAの基幹システム保守をスポット外注で解決する方法｜ベンダー廃業・保守切れでも業務を止めない3ステップ](https://anken.bisii.co.jp/blog/blog-bbbb.html)
+- [VB6・Excelマクロ(VBA)の老朽化システムをスポット外注で保守・移行する方法｜完全ガイド【2026年版】](https://anken.bisii.co.jp/blog/blog-bbbb.html)
 
 ### 発注者向け｜AI開発（ジャンルB）
 
 - [社内AIツール開発をスポット外注で作る完全ガイド【2026年版】｜費用8万円〜・事例12選](https://anken.bisii.co.jp/blog/blog-m.html)
 - [社内ナレッジ検索AI（RAG）導入 完全ガイド【2026年版】｜費用相場・4ステップ・ITヘルプデスク／技術伝承／Notion・Slack一元化の用途別事例](https://anken.bisii.co.jp/blog/blog-w.html)
-- [士業のAI活用をスポット発注で実現する方法｜税理士・社労士事務所のAI導入入門](https://anken.bisii.co.jp/blog/blog-bb.html)
+- [士業・不動産業のAI活用 完全ガイド【2026年版】｜税理士・社労士・行政書士・不動産会社の書類作成・顧客対応をAI化する3ステップ](https://anken.bisii.co.jp/blog/blog-bb.html)
 - [請求書・書類処理のAI-OCR自動化 完全ガイド【2026年版】｜費用相場・導入3ステップ・バックオフィスAI化の事例](https://anken.bisii.co.jp/blog/blog-ff.html)
 - [FDE（フォワード・デプロイド・エンジニア）とは？発注者のための活用完全ガイド【2026年版】](https://anken.bisii.co.jp/blog/blog-ii.html)
 - [契約書AIチェック導入をスポット外注で実現する方法](https://anken.bisii.co.jp/blog/blog-jj.html)
-- [不動産業のAI活用をスポット外注で実現する方法](https://anken.bisii.co.jp/blog/blog-nn.html)
 - [AI研修の費用相場と助成金【2026年版】｜形式別の料金・内訳と最大75%補助の申請手順](https://anken.bisii.co.jp/blog/blog-pp.html)
 - [EC在庫管理のAI自動化をスポット外注で実現する方法](https://anken.bisii.co.jp/blog/blog-tt.html)
 - [建設業・製造業のAI活用完全ガイド【2026年版】｜CAD図面読み取り・数量拾い出し・外観検査をスポット外注で自動化する](https://anken.bisii.co.jp/blog/blog-ww.html)
@@ -52,8 +50,7 @@
 ### 発注者向け｜ガイド・まとめ（ジャンルH）
 
 - [スポット・エンジニア外注 完全ガイド【2026年版】｜費用相場・探し方・依頼の流れ・改修依頼まで全解説](https://anken.bisii.co.jp/blog/blog-pillar.html) — スポット外注の基本を扱う決定版。採用市場の実態（求人倍率6.70倍・実質採用コスト200〜300万円）、タスク別費用相場、エンジニアの探し方5ルート、依頼の流れ、既存システム改修の3ステップ、使いこなす3つのポイント、活用事例10選、FAQ12問を収録。2026-08-21に関連記事6本を統合。
-- [デジタル化・AI導入補助金2026をスポット外注で活用する方法](https://anken.bisii.co.jp/blog/blog-cc.html)
-- [個人事業主・フリーランスのためのAI導入補助金2026活用法](https://anken.bisii.co.jp/blog/blog-ll.html)
+- [デジタル化・AI導入補助金2026の活用ガイド｜法人・個人事業主の申請の流れとスポット外注の使い方【2026年版】](https://anken.bisii.co.jp/blog/blog-cc.html)
 
 ### AIの使い方・設定・機能解説（ジャンルE）
 
@@ -69,8 +66,7 @@
 
 ### AI業務効率化｜方法・手順（ジャンルG）
 
-- [AI業務効率化の実践手順5ステップ](https://anken.bisii.co.jp/blog/blog-r.html)
-- [議事録作成をAIで自動化する手順](https://anken.bisii.co.jp/blog/blog-x.html)
+- [AI業務効率化の実践手順5ステップ（議事録・メール・報告書の自動化）](https://anken.bisii.co.jp/blog/blog-r.html)
 - [見積書作成をAIで自動化する手順](https://anken.bisii.co.jp/blog/blog-aa.html)
 - [採用業務のAI化 完全ガイド【2026年版】｜求人原稿・スカウト文から面接議事録・評価まで](https://anken.bisii.co.jp/blog/blog-oo.html)
 - [問い合わせ対応の自動化 完全ガイド【2026年版】｜AI音声応答とチャットボットの導入手順・費用・チャネルの選び方](https://anken.bisii.co.jp/blog/blog-aaa.html)
@@ -80,6 +76,8 @@
 - [給与計算の自動化 完全ガイド【2026年版】｜AI-OCRでの前処理からローコードでのシステム構築まで](https://anken.bisii.co.jp/blog/blog-ppp.html)
 - [ホテル業の電話・メール対応をAIで自動化する手順](https://anken.bisii.co.jp/blog/blog-uuu.html)
 - [文書・資料をAIでチェック・改善する完全ガイド【2026年版】｜誤字脱字の自動検出から企画書レビューまで](https://anken.bisii.co.jp/blog/blog-www.html)
+
+- [Microsoft 365 Copilot プロンプト集｜Word・Teams・Outlook・Excelで使える実践30選【2026年版】](https://anken.bisii.co.jp/blog/blog-eeee.html)
 
 ### エンジニア向け（ジャンルC・D）
 

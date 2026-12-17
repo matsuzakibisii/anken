@@ -1433,3 +1433,54 @@ img { max-width: 100%; height: auto; display: block; }
     padding: 0 var(--space-md);
   }
 }
+
+/* ── モバイル固定CTAバー（2026-08-01追加） ──────────────────
+   767px以下ではヘッダーCTA(.site-header__nav)が非表示になり、
+   サイドバーCTAも記事最下部に落ちるため、モバイル訪問者がCTAに
+   一切触れられない状態だった。常時表示の固定フッターCTAバーで補う。 */
+.mobile-sticky-cta { display: none; }
+
+@media (max-width: 767px) {
+  body { padding-bottom: 76px; }
+
+  .mobile-sticky-cta {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 999;
+    gap: 8px;
+    padding: 10px 14px calc(10px + env(safe-area-inset-bottom, 0px));
+    background: rgba(255,255,255,0.97);
+    backdrop-filter: blur(6px);
+    border-top: 1px solid var(--color-border);
+    box-shadow: 0 -8px 24px -8px rgba(0,0,0,0.28);
+  }
+
+  .mobile-sticky-cta__btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 13px 10px;
+    border-radius: 10px;
+    font-weight: 800;
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.3;
+    text-decoration: none !important;
+  }
+
+  .mobile-sticky-cta__btn--primary {
+    background: var(--color-accent);
+    color: var(--color-primary) !important;
+  }
+
+  .mobile-sticky-cta__btn--outline {
+    background: #fff;
+    border: 1.5px solid var(--color-primary);
+    color: var(--color-primary) !important;
+  }
+}

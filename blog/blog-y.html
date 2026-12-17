@@ -38,7 +38,7 @@
         "description": "スポット外注を検討する際に一番分かりにくい「費用感」を、経験帯別の時間単価とタスク別の費用相場として2026年版で整理。大手受託との違いと、コストを抑える3つのコツも解説します。",
         "image": "https://anken.bisii.co.jp/blog/images/img-y1-hero.png",
         "datePublished": "2026-06-22",
-        "dateModified": "2026-06-22",
+        "dateModified": "2026-08-01",
         "author": {
           "@type": "Organization",
           "name": "ANKEN編集部",
@@ -46,7 +46,7 @@
         },
         "publisher": {
           "@type": "Organization",
-          "name": "株式会社ビシィッ",
+          "name": "ANKEN",
           "logo": {
             "@type": "ImageObject",
             "url": "https://anken.bisii.co.jp/apple-touch-icon.png"
@@ -73,6 +73,7 @@
     ]
   }
   </script>
+  <link rel="preload" as="image" href="images/img-y1-hero.webp" fetchpriority="high" />
 </head>
 <body>
 
@@ -115,7 +116,7 @@
 
   <!-- フィーチャー画像 -->
   <div class="article-featured-img">
-    <img src="images/img-y1-hero.png" alt="コンパスが予算カードの上で正しい方角を指しているイラスト" width="1200" height="630">
+    <img src="images/img-y1-hero.webp" alt="コンパスが予算カードの上で正しい方角を指しているイラスト" width="1200" height="630" fetchpriority="high">
   </div>
 
   <!-- 記事レイアウト -->
@@ -144,6 +145,12 @@
         </ol>
       </nav>
 
+
+      <div class="cta-box" style="margin:24px 0 32px;">
+        <div class="cta-box__title">何から手をつければ…という段階でも大丈夫です</div>
+        <p class="cta-box__desc">ANKENでは、要件が固まっていない段階からのご相談も承っています。スポット外注・AI活用の進め方について、まずはお気軽にお話しください。しつこい営業は一切ありません。</p>
+        <a href="../contact.html" class="btn btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_y',event_label:'early_cta'})">👉 無料で相談する（初回相談無料・1時間以内返信）</a>
+      </div>
       <!-- 本文 -->
       <article class="article-body">
 
@@ -293,13 +300,13 @@
 
         <!-- 記事間ナビ -->
         <nav class="article-nav" aria-label="関連記事">
-          <a href="blog-x.html" class="article-nav__link article-nav__link--prev">
+          <a href="blog-w.html" class="article-nav__link article-nav__link--prev">
             <span class="article-nav__label">← 前の記事</span>
-            <span class="article-nav__title">議事録作成をAIで自動化する手順</span>
+            <span class="article-nav__title">社内ナレッジ検索AI（RAG）導入をスポット発注で実現する方法</span>
           </a>
-          <a href="blog-z.html" class="article-nav__link article-nav__link--next">
+          <a href="blog-aa.html" class="article-nav__link article-nav__link--next">
             <span class="article-nav__label">次の記事 →</span>
-            <span class="article-nav__title">カスタマーサポートのAI化（チャットボット導入）をスポット発注で実現する方法</span>
+            <span class="article-nav__title">見積書作成をAIで自動化する手順</span>
           </a>
         </nav>
 
@@ -328,11 +335,15 @@
           </li>
           <li>
             <span class="article-tag article-tag--a" style="font-size:11px;margin-bottom:4px;display:inline-block;">発注者向け｜ガイド・まとめ</span>
-            <a href="blog-cc.html">デジタル化・AI導入補助金2026をスポット外注で活用する方法</a>
+            <a href="blog-cc.html">デジタル化・AI導入補助金2026の活用ガイド【2026年版】</a>
           </li>
           <li>
             <span class="article-tag article-tag--a" style="font-size:11px;margin-bottom:4px;display:inline-block;">発注者向け｜スポット外注</span>
             <a href="blog-dd.html">kintoneカスタマイズをスポット外注で実現する方法</a>
+          </li>
+          <li>
+            <span class="article-tag article-tag--a" style="font-size:11px;margin-bottom:4px;display:inline-block;">発注者向け｜スポット外注</span>
+            <a href="blog-zzz.html">DX推進のPMをスポット外注で確保する方法</a>
           </li>
         </ul>
       </div>
@@ -359,5 +370,10 @@
     </div>
   </footer>
 
+
+<!-- モバイル固定CTAバー -->
+<div class="mobile-sticky-cta">
+  <a href="../contact.html" class="mobile-sticky-cta__btn mobile-sticky-cta__btn--primary" onclick="gtag('event','cta_click',{event_category:'blog_y',event_label:'mobile_sticky'})">無料で相談する</a>
+</div>
 </body>
 </html>
